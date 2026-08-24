@@ -21,6 +21,12 @@ const nextConfig: NextConfig = {
     // `imageSizes` covers smaller, fixed-width images and icons.
     deviceSizes: [360, 640, 768, 1024, 1280, 1440, 1920, 2560],
     imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "api.getlayers.ai",
+      },
+    ],
   },
 
   // React Compiler (automatic memoisation) is an opt-in performance win.
